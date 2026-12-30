@@ -16,7 +16,9 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
+        // Página inicial: agora é public/index.html (tema da lua).
+        // Para voltar à antiga: apague public/index.html e descomente a linha abaixo.
+        // main: resolve(__dirname, 'index.html'),
         // Páginas de vendas dedicadas de cada produto
         mix01: resolve(__dirname, 'mix-01.html'),
         kitAvancado: resolve(__dirname, 'kit-avancado.html'),
